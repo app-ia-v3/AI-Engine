@@ -1,0 +1,235 @@
+{
+  "database": "db_horarios_dev",
+  "description": "University scheduling and attendance management system",
+  "tables": [
+    {
+      "name": "asistencia",
+      "description": "Tracks attendance of teachers in classrooms, including entry/exit times.",
+      "primary_key": "id",
+      "columns": [
+        {"name": "docente_id", "type": "int", "description": "Teacher associated with the attendance record."},
+        {"name": "aula_id", "type": "int", "description": "Classroom where attendance is recorded."},
+        {"name": "fecha", "type": "datetime", "description": "Date of attendance."},
+        {"name": "dia", "type": "varchar", "description": "Day of the week."},
+        {"name": "hora", "type": "datetime", "description": "Time of entry/exit."},
+        {"name": "tipo", "type": "enum('entrada','salida')", "description": "Attendance type: entry or exit."},
+        {"name": "salida_id", "type": "int", "description": "Links to exit attendance record if any."}
+      ],
+      "foreign_keys": [
+        {"column": "docente_id", "references": "docente.id"},
+        {"column": "aula_id", "references": "aula.id"},
+        {"column": "salida_id", "references": "asistencia.id"}
+      ]
+    },
+    {
+      "name": "aula",
+      "description": "Represents classrooms including location, capacity, and optional IP address.",
+      "primary_key": "id",
+      "columns": [
+        {"name": "c_codaula", "type": "varchar", "description": "Classroom code."},
+        {"name": "n_piso", "type": "int", "description": "Floor number."},
+        {"name": "pabellon", "type": "varchar", "description": "Pavilion/Building name."},
+        {"name": "n_capacidad", "type": "varchar", "description": "Capacity of the classroom."},
+        {"name": "c_obs", "type": "text", "description": "Observations or notes."},
+        {"name": "ip", "type": "varchar", "description": "Optional IP address of classroom device."},
+        {"name": "id_aula_sigu", "type": "varchar", "description": "External mapping ID if needed."}
+      ],
+      "foreign_keys": []
+    },
+    {
+      "name": "curso",
+      "description": "Core course information including codes, names, cycles, and associated shifts.",
+      "primary_key": "id",
+      "columns": [
+        {"name": "c_codcur", "type": "varchar", "description": "Course code."},
+        {"name": "c_nomcur", "type": "varchar", "description": "Course name."},
+        {"name": "c_codesp", "type": "varchar", "description": "Specialization code."},
+        {"name": "nomesp", "type": "varchar", "description": "Specialization name."},
+        {"name": "n_ciclo", "type": "int", "description": "Academic cycle."},
+        {"name": "c_area", "type": "varchar", "description": "Course area/department."},
+        {"name": "turno_id", "type": "int", "description": "Associated shift/period."},
+        {"name": "c_alu", "type": "int", "description": "Optional student code."}
+      ],
+      "foreign_keys": [
+        {"column": "turno_id", "references": "turno.id"}
+      ]
+    },
+    {
+      "name": "docente",
+      "description": "Teacher data including working hours, role, and personal information.",
+      "primary_key": "id",
+      "columns": [
+        {"name": "c_nomdoc", "type": "varchar", "description": "Teacher name."},
+        {"name": "h_min", "type": "int", "description": "Minimum working hours."},
+        {"name": "h_max", "type": "int", "description": "Maximum working hours."},
+        {"name": "tipo", "type": "int", "description": "Teacher type code."},
+        {"name": "h_total", "type": "double", "description": "Total working hours."},
+        {"name": "id_funcion", "type": "int", "description": "Teacher role/function ID."}
+      ],
+      "foreign_keys": [
+        {"column": "id_funcion", "references": "funcion_docente.id"}
+      ]
+    },
+    {
+      "name": "horario",
+      "description": "Scheduling table linking courses, teachers, classrooms, and shifts.",
+      "primary_key": "id",
+      "columns": [
+        {"name": "dia", "type": "varchar", "description": "Day of class."},
+        {"name": "h_inicio", "type": "datetime", "description": "Start time."},
+        {"name": "h_fin", "type": "datetime", "description": "End time."},
+        {"name": "n_horas", "type": "double", "description": "Number of hours."},
+        {"name": "tipo", "type": "varchar", "description": "Class type."},
+        {"name": "modalidad", "type": "varchar", "description": "Class modality."},
+        {"name": "aula_id", "type": "int", "description": "Classroom ID."},
+        {"name": "curso_id", "type": "int", "description": "Course ID."},
+        {"name": "docente_id", "type": "int", "description": "Teacher ID."},
+        {"name": "turno_id", "type": "int", "description": "Shift/period ID."}
+      ],
+      "foreign_keys": [
+        {"column": "aula_id", "references": "aula.id"},
+        {"column": "curso_id", "references": "curso.id"},
+        {"column": "docente_id", "references": "docente.id"},
+        {"column": "turno_id", "references": "turno.id"}
+      ]
+    },
+    {
+      "name": "turno",
+      "description": "Represents academic shifts or periods, linked to courses and periods.",
+      "primary_key": "id",
+      "columns": [
+        {"name": "n_codper", "type": "int", "description": "Associated academic period code."},
+        {"name": "c_codfac", "type": "varchar", "description": "Faculty code."},
+        {"name": "nom_fac", "type": "varchar", "description": "Faculty name."},
+        {"name": "n_ciclo", "type": "int", "description": "Cycle number."}
+      ],
+      "foreign_keys": [
+        {"column": "n_codper", "references": "periodo.n_codper"}
+      ]
+    },
+    {
+      "name": "periodo",
+      "description": "Academic periods with start and end dates.",
+      "primary_key": "n_codper",
+      "columns": [
+        {"name": "f_cierre", "type": "datetime", "description": "End date of period."}
+      ],
+      "foreign_keys": []
+    },
+    {
+      "name": "grupo_sincro",
+      "description": "Represents synchronized or dependent course groups.",
+      "primary_key": "id",
+      "columns": [
+        {"name": "curso_id", "type": "int", "description": "Course ID."},
+        {"name": "padre_curso_id", "type": "int", "description": "Parent course ID."},
+        {"name": "tipo", "type": "int", "description": "Type code of synchronization."}
+      ],
+      "foreign_keys": [
+        {"column": "curso_id", "references": "curso.id"},
+        {"column": "padre_curso_id", "references": "curso.id"}
+      ]
+    },
+    {
+      "name": "departamento",
+      "description": "Represents administrative departments.",
+      "primary_key": "id",
+      "columns": [
+        {"name": "nombre", "type": "varchar", "description": "Department name."}
+      ],
+      "foreign_keys": []
+    },
+    {
+      "name": "provincia",
+      "description": "Represents provinces within departments.",
+      "primary_key": "id",
+      "columns": [
+        {"name": "nombre", "type": "varchar", "description": "Province name."},
+        {"name": "departamento_id", "type": "int", "description": "Parent department ID."}
+      ],
+      "foreign_keys": [
+        {"column": "departamento_id", "references": "departamento.id"}
+      ]
+    },
+    {
+      "name": "distrito",
+      "description": "Represents districts within provinces.",
+      "primary_key": "id",
+      "columns": [
+        {"name": "nombre", "type": "varchar", "description": "District name."},
+        {"name": "provincia_id", "type": "int", "description": "Parent province ID."}
+      ],
+      "foreign_keys": [
+        {"column": "provincia_id", "references": "provincia.id"}
+      ]
+    },
+    {
+      "name": "user",
+      "description": "System users, including authentication info and profile.",
+      "primary_key": "id",
+      "columns": [
+        {"name": "nombre", "type": "varchar", "description": "First name."},
+        {"name": "apellido", "type": "varchar", "description": "Last name."},
+        {"name": "email", "type": "varchar", "description": "Email (unique)."},
+        {"name": "authProvider", "type": "enum('LOCAL','GOOGLE','MICROSOFT')", "description": "Authentication provider."},
+        {"name": "estado", "type": "char", "description": "Active state."}
+      ],
+      "foreign_keys": []
+    },
+    {
+      "name": "modulo",
+      "description": "System module for grouping items in RBAC.",
+      "primary_key": "id",
+      "columns": [
+        {"name": "nombre", "type": "varchar", "description": "Module name."},
+        {"name": "codigo", "type": "varchar", "description": "Module code."}
+      ],
+      "foreign_keys": []
+    },
+    {
+      "name": "item",
+      "description": "Individual system features or actions for RBAC.",
+      "primary_key": "id",
+      "columns": [
+        {"name": "nombre", "type": "varchar", "description": "Item name."},
+        {"name": "codigo", "type": "varchar", "description": "Item code."},
+        {"name": "modulo_id", "type": "int", "description": "Parent module ID."}
+      ],
+      "foreign_keys": [
+        {"column": "modulo_id", "references": "modulo.id"}
+      ]
+    },
+    {
+      "name": "permission",
+      "description": "Maps users to items for RBAC with active state.",
+      "primary_key": "id",
+      "columns": [
+        {"name": "user_id", "type": "int", "description": "User ID."},
+        {"name": "item_id", "type": "int", "description": "Item ID."},
+        {"name": "estado", "type": "char", "description": "Permission state."}
+      ],
+      "foreign_keys": [
+        {"column": "user_id", "references": "user.id"},
+        {"column": "item_id", "references": "item.id"}
+      ]
+    },
+    {
+      "name": "log",
+      "description": "Tracks user actions, before/after snapshots, and IP address.",
+      "primary_key": "id",
+      "columns": [
+        {"name": "user_id", "type": "int", "description": "User performing action."},
+        {"name": "entidad", "type": "varchar", "description": "Entity acted on."},
+        {"name": "accion", "type": "varchar", "description": "Action performed."},
+        {"name": "descripcion", "type": "text", "description": "Action description."},
+        {"name": "before", "type": "json", "description": "Before state."},
+        {"name": "after", "type": "json", "description": "After state."},
+        {"name": "ip", "type": "varchar", "description": "IP address of user."}
+      ],
+      "foreign_keys": [
+        {"column": "user_id", "references": "user.id"}
+      ]
+    }
+  ]
+}
+

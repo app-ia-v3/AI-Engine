@@ -1,0 +1,128 @@
+[
+  {
+    "table": "asistencia",
+    "column": "aula_id",
+    "constraint": "asistencia_aula_id_fkey",
+    "referenced_table": "aula",
+    "referenced_column": "id"
+  },
+  {
+    "table": "asistencia",
+    "column": "docente_id",
+    "constraint": "asistencia_docente_id_fkey",
+    "referenced_table": "docente",
+    "referenced_column": "id"
+  },
+  {
+    "table": "asistencia",
+    "column": "salida_id",
+    "constraint": "asistencia_salida_id_fkey",
+    "referenced_table": "asistencia",
+    "referenced_column": "id"
+  },
+  {
+    "table": "curso",
+    "column": "turno_id",
+    "constraint": "curso_turno_id_fkey",
+    "referenced_table": "turno",
+    "referenced_column": "id"
+  },
+  {
+    "table": "distrito",
+    "column": "provincia_id",
+    "constraint": "distrito_provincia_id_fkey",
+    "referenced_table": "provincia",
+    "referenced_column": "id"
+  },
+  {
+    "table": "docente",
+    "column": "id_funcion",
+    "constraint": "docente_ibfk_1",
+    "referenced_table": "funcion_docente",
+    "referenced_column": "id"
+  },
+  {
+    "table": "grupo_sincro",
+    "column": "curso_id",
+    "constraint": "grupo_sincro_curso_id_fkey",
+    "referenced_table": "curso",
+    "referenced_column": "id"
+  },
+  {
+    "table": "grupo_sincro",
+    "column": "padre_curso_id",
+    "constraint": "grupo_sincro_padre_curso_id_fkey",
+    "referenced_table": "curso",
+    "referenced_column": "id"
+  },
+  {
+    "table": "horario",
+    "column": "aula_id",
+    "constraint": "horario_aula_id_fkey",
+    "referenced_table": "aula",
+    "referenced_column": "id"
+  },
+  {
+    "table": "horario",
+    "column": "curso_id",
+    "constraint": "horario_curso_id_fkey",
+    "referenced_table": "curso",
+    "referenced_column": "id"
+  },
+  {
+    "table": "horario",
+    "column": "docente_id",
+    "constraint": "horario_docente_id_fkey",
+    "referenced_table": "docente",
+    "referenced_column": "id"
+  },
+  {
+    "table": "horario",
+    "column": "turno_id",
+    "constraint": "horario_turno_id_fkey",
+    "referenced_table": "turno",
+    "referenced_column": "id"
+  },
+  {
+    "table": "item",
+    "column": "modulo_id",
+    "constraint": "item_modulo_id_fkey",
+    "referenced_table": "modulo",
+    "referenced_column": "id"
+  },
+  {
+    "table": "log",
+    "column": "user_id",
+    "constraint": "log_user_id_fkey",
+    "referenced_table": "user",
+    "referenced_column": "id"
+  },
+  {
+    "table": "permission",
+    "column": "item_id",
+    "constraint": "permission_item_id_fkey",
+    "referenced_table": "item",
+    "referenced_column": "id"
+  },
+  {
+    "table": "permission",
+    "column": "user_id",
+    "constraint": "permission_user_id_fkey",
+    "referenced_table": "user",
+    "referenced_column": "id"
+  },
+  {
+    "table": "provincia",
+    "column": "departamento_id",
+    "constraint": "provincia_departamento_id_fkey",
+    "referenced_table": "departamento",
+    "referenced_column": "id"
+  },
+  {
+    "table": "turno",
+    "column": "n_codper",
+    "constraint": "turno_n_codper_fkey",
+    "referenced_table": "periodo",
+    "referenced_column": "n_codper"
+  }
+]

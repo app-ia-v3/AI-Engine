@@ -1,0 +1,1223 @@
+{
+  "database": "db_horarios_dev",
+  "relations": [
+    {
+      "table": "asistencia",
+      "column": "aula_id",
+      "referenced_table": "aula",
+      "referenced_column": "id",
+      "constraint": "asistencia_aula_id_fkey"
+    },
+    {
+      "table": "asistencia",
+      "column": "docente_id",
+      "referenced_table": "docente",
+      "referenced_column": "id",
+      "constraint": "asistencia_docente_id_fkey"
+    },
+    {
+      "table": "asistencia",
+      "column": "salida_id",
+      "referenced_table": "asistencia",
+      "referenced_column": "id",
+      "constraint": "asistencia_salida_id_fkey"
+    },
+    {
+      "table": "curso",
+      "column": "turno_id",
+      "referenced_table": "turno",
+      "referenced_column": "id",
+      "constraint": "curso_turno_id_fkey"
+    },
+    {
+      "table": "distrito",
+      "column": "provincia_id",
+      "referenced_table": "provincia",
+      "referenced_column": "id",
+      "constraint": "distrito_provincia_id_fkey"
+    },
+    {
+      "table": "docente",
+      "column": "id_funcion",
+      "referenced_table": "funcion_docente",
+      "referenced_column": "id",
+      "constraint": "docente_ibfk_1"
+    },
+    {
+      "table": "grupo_sincro",
+      "column": "curso_id",
+      "referenced_table": "curso",
+      "referenced_column": "id",
+      "constraint": "grupo_sincro_curso_id_fkey"
+    },
+    {
+      "table": "grupo_sincro",
+      "column": "padre_curso_id",
+      "referenced_table": "curso",
+      "referenced_column": "id",
+      "constraint": "grupo_sincro_padre_curso_id_fkey"
+    },
+    {
+      "table": "horario",
+      "column": "aula_id",
+      "referenced_table": "aula",
+      "referenced_column": "id",
+      "constraint": "horario_aula_id_fkey"
+    },
+    {
+      "table": "horario",
+      "column": "curso_id",
+      "referenced_table": "curso",
+      "referenced_column": "id",
+      "constraint": "horario_curso_id_fkey"
+    },
+    {
+      "table": "horario",
+      "column": "docente_id",
+      "referenced_table": "docente",
+      "referenced_column": "id",
+      "constraint": "horario_docente_id_fkey"
+    },
+    {
+      "table": "horario",
+      "column": "turno_id",
+      "referenced_table": "turno",
+      "referenced_column": "id",
+      "constraint": "horario_turno_id_fkey"
+    },
+    {
+      "table": "item",
+      "column": "modulo_id",
+      "referenced_table": "modulo",
+      "referenced_column": "id",
+      "constraint": "item_modulo_id_fkey"
+    },
+    {
+      "table": "log",
+      "column": "user_id",
+      "referenced_table": "user",
+      "referenced_column": "id",
+      "constraint": "log_user_id_fkey"
+    },
+    {
+      "table": "permission",
+      "column": "item_id",
+      "referenced_table": "item",
+      "referenced_column": "id",
+      "constraint": "permission_item_id_fkey"
+    },
+    {
+      "table": "permission",
+      "column": "user_id",
+      "referenced_table": "user",
+      "referenced_column": "id",
+      "constraint": "permission_user_id_fkey"
+    },
+    {
+      "table": "provincia",
+      "column": "departamento_id",
+      "referenced_table": "departamento",
+      "referenced_column": "id",
+      "constraint": "provincia_departamento_id_fkey"
+    },
+    {
+      "table": "turno",
+      "column": "n_codper",
+      "referenced_table": "periodo",
+      "referenced_column": "n_codper",
+      "constraint": "turno_n_codper_fkey"
+    }
+  ],
+  "tables": {
+    "user": [
+      {
+        "name": "apellido",
+        "type": "varchar(191)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "authProvider",
+        "type": "enum('LOCAL','GOOGLE','MICROSOFT')",
+        "nullable": "NO",
+        "key": "",
+        "default": "LOCAL",
+        "extra": ""
+      },
+      {
+        "name": "createdAt",
+        "type": "datetime(3)",
+        "nullable": "NO",
+        "key": "",
+        "default": "CURRENT_TIMESTAMP(3)",
+        "extra": "DEFAULT_GENERATED"
+      },
+      {
+        "name": "email",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "UNI",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "estado",
+        "type": "char(1)",
+        "nullable": "NO",
+        "key": "",
+        "default": "A",
+        "extra": ""
+      },
+      {
+        "name": "genero",
+        "type": "varchar(191)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "googleId",
+        "type": "varchar(191)",
+        "nullable": "YES",
+        "key": "UNI",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "grado",
+        "type": "varchar(191)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      {
+        "name": "microsoftId",
+        "type": "varchar(191)",
+        "nullable": "YES",
+        "key": "UNI",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "nombre",
+        "type": "varchar(191)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "password",
+        "type": "varchar(191)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "updatedAt",
+        "type": "datetime(3)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      }
+    ],
+    "turno": [
+      {
+        "name": "c_codesp",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_codfac",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_codmod",
+        "type": "int",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_grpcur",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_nommod",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "estado",
+        "type": "int",
+        "nullable": "NO",
+        "key": "",
+        "default": "0",
+        "extra": ""
+      },
+      {
+        "name": "id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      {
+        "name": "n_ciclo",
+        "type": "int",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "n_codper",
+        "type": "int",
+        "nullable": "NO",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "n_codpla",
+        "type": "int",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "nom_fac",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "nomesp",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "subido_sigu",
+        "type": "tinyint(1)",
+        "nullable": "NO",
+        "key": "",
+        "default": "0",
+        "extra": ""
+      }
+    ],
+    "distrito": [
+      {
+        "name": "id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      {
+        "name": "nombre",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "provincia_id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      }
+    ],
+    "provincia": [
+      {
+        "name": "departamento_id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      {
+        "name": "nombre",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      }
+    ],
+    "modulo": [
+      {
+        "name": "codigo",
+        "type": "varchar(255)",
+        "nullable": "NO",
+        "key": "UNI",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "createdAt",
+        "type": "timestamp",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "estado",
+        "type": "char(1)",
+        "nullable": "NO",
+        "key": "",
+        "default": "A",
+        "extra": ""
+      },
+      {
+        "name": "icono",
+        "type": "text",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      {
+        "name": "nombre",
+        "type": "varchar(255)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "updatedAt",
+        "type": "timestamp",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      }
+    ],
+    "permission": [
+      {
+        "name": "createdAt",
+        "type": "timestamp",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "estado",
+        "type": "char(1)",
+        "nullable": "NO",
+        "key": "",
+        "default": "A",
+        "extra": ""
+      },
+      {
+        "name": "id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      {
+        "name": "item_id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "updatedAt",
+        "type": "timestamp",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "user_id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      }
+    ],
+    "periodo": [
+      {
+        "name": "f_cierre",
+        "type": "datetime(3)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "n_codper",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": ""
+      }
+    ],
+    "asistencia": [
+      {
+        "name": "aula_id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "dia",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "docente_id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "fecha",
+        "type": "datetime(3)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "hora",
+        "type": "datetime(3)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      {
+        "name": "salida_id",
+        "type": "int",
+        "nullable": "YES",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "tipo",
+        "type": "enum('entrada','salida')",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      }
+    ],
+    "departamento": [
+      {
+        "name": "id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      {
+        "name": "nombre",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      }
+    ],
+    "aula": [
+      {
+        "name": "c_codaula",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_obs",
+        "type": "text",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      {
+        "name": "id_aula_sigu",
+        "type": "varchar(191)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "ip",
+        "type": "varchar(191)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "n_capacidad",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "n_piso",
+        "type": "int",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "pabellon",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      }
+    ],
+    "curso": [
+      {
+        "name": "c_alu",
+        "type": "int",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_area",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_codcur",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_codcur_equ",
+        "type": "varchar(191)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_codesp",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_codesp_equ",
+        "type": "varchar(191)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_codfac",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_codfac_equ",
+        "type": "varchar(191)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_codmod",
+        "type": "int",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_codmod_equ",
+        "type": "int",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_nomcur",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_nomcur_equ",
+        "type": "varchar(191)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      {
+        "name": "n_ciclo",
+        "type": "int",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "n_codper",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "n_codper_equ",
+        "type": "varchar(191)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "nom_fac",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "nomesp",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "turno_id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      }
+    ],
+    "item": [
+      {
+        "name": "codigo",
+        "type": "varchar(255)",
+        "nullable": "NO",
+        "key": "UNI",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "createdAt",
+        "type": "timestamp",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      {
+        "name": "modulo_id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "nombre",
+        "type": "varchar(255)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "updatedAt",
+        "type": "timestamp",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      }
+    ],
+    "grupo_sincro": [
+      {
+        "name": "curso_id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      {
+        "name": "padre_curso_id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "shortname",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "tipo",
+        "type": "int",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      }
+    ],
+    "log": [
+      {
+        "name": "accion",
+        "type": "varchar(50)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "after",
+        "type": "json",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "before",
+        "type": "json",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "createdAt",
+        "type": "datetime(3)",
+        "nullable": "NO",
+        "key": "",
+        "default": "CURRENT_TIMESTAMP(3)",
+        "extra": "DEFAULT_GENERATED"
+      },
+      {
+        "name": "descripcion",
+        "type": "text",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "entidad",
+        "type": "varchar(100)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      {
+        "name": "ip",
+        "type": "varchar(45)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "user_id",
+        "type": "int",
+        "nullable": "YES",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      }
+    ],
+    "docente": [
+      {
+        "name": "c_codfac",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_dnidoc",
+        "type": "char(8)",
+        "nullable": "NO",
+        "key": "UNI",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_nomdoc",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "h_max",
+        "type": "int",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "h_min",
+        "type": "int",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "h_rectorado",
+        "type": "int",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "h_total",
+        "type": "double",
+        "nullable": "NO",
+        "key": "",
+        "default": "0",
+        "extra": ""
+      },
+      {
+        "name": "id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      {
+        "name": "id_funcion",
+        "type": "int",
+        "nullable": "YES",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "nom_fac",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "tipo",
+        "type": "int",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "v1",
+        "type": "int",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "v2",
+        "type": "int",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      }
+    ],
+    "funcion_docente": [
+      {
+        "name": "descripcion",
+        "type": "varchar(50)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": ""
+      }
+    ],
+    "horario": [
+      {
+        "name": "aula_id",
+        "type": "int",
+        "nullable": "YES",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "c_color",
+        "type": "varchar(191)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "curso_id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "dia",
+        "type": "varchar(191)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "docente_id",
+        "type": "int",
+        "nullable": "YES",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "h_fin",
+        "type": "datetime(3)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "h_inicio",
+        "type": "datetime(3)",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "h_umaPlus",
+        "type": "double",
+        "nullable": "YES",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "PRI",
+        "default": null,
+        "extra": "auto_increment"
+      },
+      {
+        "name": "modalidad",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "n_horas",
+        "type": "double",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "tipo",
+        "type": "varchar(191)",
+        "nullable": "NO",
+        "key": "",
+        "default": null,
+        "extra": ""
+      },
+      {
+        "name": "turno_id",
+        "type": "int",
+        "nullable": "NO",
+        "key": "MUL",
+        "default": null,
+        "extra": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,1978 @@
+{
+  "database": "db_horarios_dev",
+  "tables": [
+    {
+      "table_name": "Sheet1",
+      "columns": [
+        "id",
+        "n_codper",
+        "c_codmod",
+        "c_codesp",
+        "n_ciclo",
+        "c_codcur",
+        "c_alu",
+        "c_grpcur",
+        "turno_id"
+      ],
+      "sample_data": [
+        {
+          "id": 3880,
+          "n_codper": 2025,
+          "c_codmod": 1,
+          "c_codesp": "S1",
+          "n_ciclo": 1,
+          "c_codcur": "PESG5012",
+          "c_alu": "30",
+          "c_grpcur": "MP1",
+          "turno_id": 2392
+        },
+        {
+          "id": 3881,
+          "n_codper": 2025,
+          "c_codmod": 1,
+          "c_codesp": "S1",
+          "n_ciclo": 1,
+          "c_codcur": "PESG5015",
+          "c_alu": "30",
+          "c_grpcur": "MP1",
+          "turno_id": 2392
+        },
+        {
+          "id": 3882,
+          "n_codper": 2025,
+          "c_codmod": 1,
+          "c_codesp": "S1",
+          "n_ciclo": 1,
+          "c_codcur": "PENF5011",
+          "c_alu": "33",
+          "c_grpcur": "MP1",
+          "turno_id": 2392
+        },
+        {
+          "id": 3883,
+          "n_codper": 2025,
+          "c_codmod": 1,
+          "c_codesp": "S1",
+          "n_ciclo": 1,
+          "c_codcur": "PESG5014",
+          "c_alu": "30",
+          "c_grpcur": "MP1",
+          "turno_id": 2392
+        },
+        {
+          "id": 3884,
+          "n_codper": 2025,
+          "c_codmod": 1,
+          "c_codesp": "S1",
+          "n_ciclo": 1,
+          "c_codcur": "PESG5011",
+          "c_alu": "30",
+          "c_grpcur": "MP1",
+          "turno_id": 2392
+        },
+        {
+          "id": 3885,
+          "n_codper": 2025,
+          "c_codmod": 1,
+          "c_codesp": "S1",
+          "n_ciclo": 1,
+          "c_codcur": "PESG5013",
+          "c_alu": "30",
+          "c_grpcur": "MP1",
+          "turno_id": 2392
+        },
+        {
+          "id": 3886,
+          "n_codper": 2025,
+          "c_codmod": 2,
+          "c_codesp": "S1",
+          "n_ciclo": 1,
+          "c_codcur": "SESG3012",
+          "c_alu": "30",
+          "c_grpcur": "MS1",
+          "turno_id": 2393
+        },
+        {
+          "id": 3887,
+          "n_codper": 2025,
+          "c_codmod": 2,
+          "c_codesp": "S1",
+          "n_ciclo": 1,
+          "c_codcur": "SESG3015",
+          "c_alu": "30",
+          "c_grpcur": "MS1",
+          "turno_id": 2393
+        },
+        {
+          "id": 3888,
+          "n_codper": 2025,
+          "c_codmod": 2,
+          "c_codesp": "S1",
+          "n_ciclo": 1,
+          "c_codcur": "SENF3011",
+          "c_alu": "33",
+          "c_grpcur": "MS1",
+          "turno_id": 2393
+        },
+        {
+          "id": 3889,
+          "n_codper": 2025,
+          "c_codmod": 2,
+          "c_codesp": "S1",
+          "n_ciclo": 1,
+          "c_codcur": "SESG3014",
+          "c_alu": "30",
+          "c_grpcur": "MS1",
+          "turno_id": 2393
+        }
+      ]
+    },
+    {
+      "table_name": "_prisma_migrations",
+      "columns": [
+        "id",
+        "checksum",
+        "finished_at",
+        "migration_name",
+        "logs",
+        "rolled_back_at",
+        "started_at",
+        "applied_steps_count"
+      ],
+      "sample_data": [
+        {
+          "id": "008143e1-bd9d-4148-b390-16291a2ed847",
+          "checksum": "3cfdfc125a116c3a5b31ea82ed8f6c80963dd0b2f0a726c905ab531e054251d1",
+          "finished_at": "2025-05-29T20:09:37.942000",
+          "migration_name": "20250423220851_",
+          "logs": null,
+          "rolled_back_at": null,
+          "started_at": "2025-05-29T20:09:37.354000",
+          "applied_steps_count": 1
+        },
+        {
+          "id": "16730763-f196-41a9-b572-7aacd1f68cfb",
+          "checksum": "b0e9104336e8b74a4f6dc5a166661029ba5b237cda398252997c953af72c3e5b",
+          "finished_at": "2025-05-29T20:09:30.840000",
+          "migration_name": "20250415170133_",
+          "logs": null,
+          "rolled_back_at": null,
+          "started_at": "2025-05-29T20:09:28.383000",
+          "applied_steps_count": 1
+        },
+        {
+          "id": "1f2f5612-87b9-4e49-8e5f-88b9177f7f18",
+          "checksum": "3cfdfc125a116c3a5b31ea82ed8f6c80963dd0b2f0a726c905ab531e054251d1",
+          "finished_at": "2025-05-29T20:09:32.575000",
+          "migration_name": "20250422152411_",
+          "logs": null,
+          "rolled_back_at": null,
+          "started_at": "2025-05-29T20:09:31.987000",
+          "applied_steps_count": 1
+        },
+        {
+          "id": "38b811b0-3728-4ab6-96e2-1ac93b98a366",
+          "checksum": "3cfdfc125a116c3a5b31ea82ed8f6c80963dd0b2f0a726c905ab531e054251d1",
+          "finished_at": "2025-05-29T20:09:35.665000",
+          "migration_name": "20250423205119_",
+          "logs": null,
+          "rolled_back_at": null,
+          "started_at": "2025-05-29T20:09:34.542000",
+          "applied_steps_count": 1
+        },
+        {
+          "id": "52555ca3-f6b8-44fd-8512-8b816612b8e4",
+          "checksum": "3cfdfc125a116c3a5b31ea82ed8f6c80963dd0b2f0a726c905ab531e054251d1",
+          "finished_at": "2025-05-29T20:09:41.586000",
+          "migration_name": "20250519180648_",
+          "logs": null,
+          "rolled_back_at": null,
+          "started_at": "2025-05-29T20:09:40.869000",
+          "applied_steps_count": 1
+        },
+        {
+          "id": "52d8da0c-8d3b-4ea2-a8f0-28bc035a76ba",
+          "checksum": "157ca7874dea95436737de1551424942f83cfe03711b2d148295228567a2a953",
+          "finished_at": "2025-05-29T20:09:39.867000",
+          "migration_name": "20250519180227_",
+          "logs": null,
+          "rolled_back_at": null,
+          "started_at": "2025-05-29T20:09:39.180000",
+          "applied_steps_count": 1
+        },
+        {
+          "id": "52e7ce3a-3ce9-4716-9643-b40a78dfc2f0",
+          "checksum": "27c2eb99c91b3dd58eee7d868ff25a0ec1b2f0419a79b3fbfe265d6768a1ae45",
+          "finished_at": "2025-05-29T20:09:31.811000",
+          "migration_name": "20250415230125_",
+          "logs": null,
+          "rolled_back_at": null,
+          "started_at": "2025-05-29T20:09:31.188000",
+          "applied_steps_count": 1
+        },
+        {
+          "id": "5d9a9e47-eaf0-4034-a126-6674656d088c",
+          "checksum": "6ff4008acd15ecad7622e952ccf2aec0f6237c2b8ad144c159ed8ab039dd5a6b",
+          "finished_at": "2025-05-29T20:09:38.998000",
+          "migration_name": "20250515152729_",
+          "logs": null,
+          "rolled_back_at": null,
+          "started_at": "2025-05-29T20:09:38.118000",
+          "applied_steps_count": 1
+        },
+        {
+          "id": "71f02ebd-b0d2-409a-8dc6-ad4954a636fe",
+          "checksum": "3cfdfc125a116c3a5b31ea82ed8f6c80963dd0b2f0a726c905ab531e054251d1",
+          "finished_at": "2025-05-29T20:09:43.109000",
+          "migration_name": "20250519180929_",
+          "logs": null,
+          "rolled_back_at": null,
+          "started_at": "2025-05-29T20:09:42.521000",
+          "applied_steps_count": 1
+        },
+        {
+          "id": "75475f09-3d88-496d-85fc-46cb2acaaf8a",
+          "checksum": "155cb26b341a024ecdf79c623af90aec9e415086a230e97ffae2a9199172b88c",
+          "finished_at": "2025-05-29T20:10:41.599000",
+          "migration_name": "20250529201039_",
+          "logs": null,
+          "rolled_back_at": null,
+          "started_at": "2025-05-29T20:10:40.207000",
+          "applied_steps_count": 1
+        }
+      ]
+    },
+    {
+      "table_name": "asistencia",
+      "columns": [
+        "id",
+        "docente_id",
+        "aula_id",
+        "fecha",
+        "dia",
+        "hora",
+        "tipo",
+        "salida_id"
+      ],
+      "sample_data": []
+    },
+    {
+      "table_name": "aula",
+      "columns": [
+        "id",
+        "c_codaula",
+        "n_piso",
+        "pabellon",
+        "n_capacidad",
+        "c_obs",
+        "ip",
+        "id_aula_sigu"
+      ],
+      "sample_data": [
+        {
+          "id": 1,
+          "c_codaula": "1",
+          "n_piso": -1,
+          "pabellon": "B",
+          "n_capacidad": "45",
+          "c_obs": null,
+          "ip": "192.168.1.212",
+          "id_aula_sigu": null
+        },
+        {
+          "id": 2,
+          "c_codaula": "2",
+          "n_piso": -1,
+          "pabellon": "B",
+          "n_capacidad": "45",
+          "c_obs": null,
+          "ip": "192.168.1.213",
+          "id_aula_sigu": null
+        },
+        {
+          "id": 3,
+          "c_codaula": "3",
+          "n_piso": -1,
+          "pabellon": "B",
+          "n_capacidad": "60",
+          "c_obs": null,
+          "ip": "192.168.1.214",
+          "id_aula_sigu": null
+        },
+        {
+          "id": 4,
+          "c_codaula": "AUDITORIA",
+          "n_piso": -1,
+          "pabellon": "B",
+          "n_capacidad": "60",
+          "c_obs": null,
+          "ip": null,
+          "id_aula_sigu": null
+        },
+        {
+          "id": 5,
+          "c_codaula": "LAB COMPUTO",
+          "n_piso": -1,
+          "pabellon": "C",
+          "n_capacidad": "60",
+          "c_obs": null,
+          "ip": null,
+          "id_aula_sigu": null
+        },
+        {
+          "id": 6,
+          "c_codaula": "101",
+          "n_piso": 1,
+          "pabellon": "B",
+          "n_capacidad": "45",
+          "c_obs": null,
+          "ip": null,
+          "id_aula_sigu": "90"
+        },
+        {
+          "id": 7,
+          "c_codaula": "102",
+          "n_piso": 1,
+          "pabellon": "B",
+          "n_capacidad": "45",
+          "c_obs": null,
+          "ip": null,
+          "id_aula_sigu": "91"
+        },
+        {
+          "id": 8,
+          "c_codaula": "103",
+          "n_piso": 1,
+          "pabellon": "B",
+          "n_capacidad": "50",
+          "c_obs": null,
+          "ip": null,
+          "id_aula_sigu": "92"
+        },
+        {
+          "id": 9,
+          "c_codaula": "104",
+          "n_piso": 1,
+          "pabellon": "B",
+          "n_capacidad": "50",
+          "c_obs": null,
+          "ip": null,
+          "id_aula_sigu": "93"
+        },
+        {
+          "id": 10,
+          "c_codaula": "201",
+          "n_piso": 2,
+          "pabellon": "B",
+          "n_capacidad": "25",
+          "c_obs": null,
+          "ip": null,
+          "id_aula_sigu": "94"
+        }
+      ]
+    },
+    {
+      "table_name": "curso",
+      "columns": [
+        "id",
+        "n_codper",
+        "c_codmod",
+        "c_codfac",
+        "nom_fac",
+        "c_codesp",
+        "nomesp",
+        "c_codcur",
+        "c_nomcur",
+        "n_ciclo",
+        "c_area",
+        "n_codper_equ",
+        "c_codmod_equ",
+        "c_codfac_equ",
+        "c_codesp_equ",
+        "c_codcur_equ",
+        "c_nomcur_equ",
+        "turno_id",
+        "c_alu"
+      ],
+      "sample_data": [
+        {
+          "id": 192,
+          "n_codper": "2025",
+          "c_codmod": 2,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS",
+          "c_codesp": "E6",
+          "nomesp": "INGENIERÍA DE INTELIGENCIA ARTIFICIAL",
+          "c_codcur": "SIIA2032",
+          "c_nomcur": "CALCULO Y ALGEBRA LINEAL",
+          "n_ciclo": 3,
+          "c_area": "EC",
+          "n_codper_equ": null,
+          "c_codmod_equ": null,
+          "c_codfac_equ": null,
+          "c_codesp_equ": null,
+          "c_codcur_equ": null,
+          "c_nomcur_equ": null,
+          "turno_id": 2157,
+          "c_alu": 5
+        },
+        {
+          "id": 193,
+          "n_codper": "2025",
+          "c_codmod": 2,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS",
+          "c_codesp": "E6",
+          "nomesp": "INGENIERÍA DE INTELIGENCIA ARTIFICIAL",
+          "c_codcur": "SESG3032",
+          "c_nomcur": "ESTADISTICA GENERAL",
+          "n_ciclo": 3,
+          "c_area": "FG",
+          "n_codper_equ": null,
+          "c_codmod_equ": null,
+          "c_codfac_equ": null,
+          "c_codesp_equ": null,
+          "c_codcur_equ": null,
+          "c_nomcur_equ": null,
+          "turno_id": 2157,
+          "c_alu": 4
+        },
+        {
+          "id": 194,
+          "n_codper": "2025",
+          "c_codmod": 2,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS",
+          "c_codesp": "E6",
+          "nomesp": "INGENIERÍA DE INTELIGENCIA ARTIFICIAL",
+          "c_codcur": "SIIA2033",
+          "c_nomcur": "INTRODUCCION A LA CIENCIA DE DATOS",
+          "n_ciclo": 3,
+          "c_area": "EC",
+          "n_codper_equ": null,
+          "c_codmod_equ": null,
+          "c_codfac_equ": null,
+          "c_codesp_equ": null,
+          "c_codcur_equ": null,
+          "c_nomcur_equ": null,
+          "turno_id": 2157,
+          "c_alu": 4
+        },
+        {
+          "id": 195,
+          "n_codper": "2025",
+          "c_codmod": 2,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS",
+          "c_codesp": "E6",
+          "nomesp": "INGENIERÍA DE INTELIGENCIA ARTIFICIAL",
+          "c_codcur": "SIIA2034",
+          "c_nomcur": "LOGICA DIGITAL Y ORGANIZACION DE COMPUTADORAS",
+          "n_ciclo": 3,
+          "c_area": "EC",
+          "n_codper_equ": null,
+          "c_codmod_equ": null,
+          "c_codfac_equ": null,
+          "c_codesp_equ": null,
+          "c_codcur_equ": null,
+          "c_nomcur_equ": null,
+          "turno_id": 2157,
+          "c_alu": 11
+        },
+        {
+          "id": 196,
+          "n_codper": "2025",
+          "c_codmod": 2,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS",
+          "c_codesp": "E6",
+          "nomesp": "INGENIERÍA DE INTELIGENCIA ARTIFICIAL",
+          "c_codcur": "SIIA2031",
+          "c_nomcur": "MATEMATICAS DISCRETAS II",
+          "n_ciclo": 3,
+          "c_area": "EF",
+          "n_codper_equ": null,
+          "c_codmod_equ": null,
+          "c_codfac_equ": null,
+          "c_codesp_equ": null,
+          "c_codcur_equ": null,
+          "c_nomcur_equ": null,
+          "turno_id": 2157,
+          "c_alu": 17
+        },
+        {
+          "id": 197,
+          "n_codper": "2025",
+          "c_codmod": 2,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS",
+          "c_codesp": "E6",
+          "nomesp": "INGENIERÍA DE INTELIGENCIA ARTIFICIAL",
+          "c_codcur": "SIIA2042",
+          "c_nomcur": "ESTRUCTURA DE DATOS Y ALGORITMOS",
+          "n_ciclo": 4,
+          "c_area": "EC",
+          "n_codper_equ": null,
+          "c_codmod_equ": null,
+          "c_codfac_equ": null,
+          "c_codesp_equ": null,
+          "c_codcur_equ": null,
+          "c_nomcur_equ": null,
+          "turno_id": 2158,
+          "c_alu": 14
+        },
+        {
+          "id": 198,
+          "n_codper": "2025",
+          "c_codmod": 2,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS",
+          "c_codesp": "E6",
+          "nomesp": "INGENIERÍA DE INTELIGENCIA ARTIFICIAL",
+          "c_codcur": "SESG3041",
+          "c_nomcur": "INGLES II",
+          "n_ciclo": 4,
+          "c_area": "FG",
+          "n_codper_equ": "2023",
+          "c_codmod_equ": 2,
+          "c_codfac_equ": "E",
+          "c_codesp_equ": "E6",
+          "c_codcur_equ": "ESG0205",
+          "c_nomcur_equ": "INGLÉS II",
+          "turno_id": 2158,
+          "c_alu": 10
+        },
+        {
+          "id": 199,
+          "n_codper": "2025",
+          "c_codmod": 2,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS",
+          "c_codesp": "E6",
+          "nomesp": "INGENIERÍA DE INTELIGENCIA ARTIFICIAL",
+          "c_codcur": "SIIA2041",
+          "c_nomcur": "PROBABILIDAD Y ESTADISTICA PARA IA",
+          "n_ciclo": 4,
+          "c_area": "EC",
+          "n_codper_equ": null,
+          "c_codmod_equ": null,
+          "c_codfac_equ": null,
+          "c_codesp_equ": null,
+          "c_codcur_equ": null,
+          "c_nomcur_equ": null,
+          "turno_id": 2158,
+          "c_alu": 14
+        },
+        {
+          "id": 200,
+          "n_codper": "2025",
+          "c_codmod": 2,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS",
+          "c_codesp": "E6",
+          "nomesp": "INGENIERÍA DE INTELIGENCIA ARTIFICIAL",
+          "c_codcur": "SIIA2043",
+          "c_nomcur": "PROGRAMACION ORIENTADA A OBJETOS (C++)",
+          "n_ciclo": 4,
+          "c_area": "EC",
+          "n_codper_equ": null,
+          "c_codmod_equ": null,
+          "c_codfac_equ": null,
+          "c_codesp_equ": null,
+          "c_codcur_equ": null,
+          "c_nomcur_equ": null,
+          "turno_id": 2158,
+          "c_alu": 14
+        },
+        {
+          "id": 201,
+          "n_codper": "2025",
+          "c_codmod": 2,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS",
+          "c_codesp": "E6",
+          "nomesp": "INGENIERÍA DE INTELIGENCIA ARTIFICIAL",
+          "c_codcur": "SIIA2044",
+          "c_nomcur": "SISTEMAS DE GESTION DE BASE DE DATOS",
+          "n_ciclo": 4,
+          "c_area": "EC",
+          "n_codper_equ": null,
+          "c_codmod_equ": null,
+          "c_codfac_equ": null,
+          "c_codesp_equ": null,
+          "c_codcur_equ": null,
+          "c_nomcur_equ": null,
+          "turno_id": 2158,
+          "c_alu": 14
+        }
+      ]
+    },
+    {
+      "table_name": "departamento",
+      "columns": [
+        "id",
+        "nombre"
+      ],
+      "sample_data": [
+        {
+          "id": 1,
+          "nombre": "Amazonas"
+        },
+        {
+          "id": 2,
+          "nombre": "Áncash"
+        },
+        {
+          "id": 3,
+          "nombre": "Apurímac"
+        },
+        {
+          "id": 4,
+          "nombre": "Arequipa"
+        },
+        {
+          "id": 5,
+          "nombre": "Ayacucho"
+        },
+        {
+          "id": 6,
+          "nombre": "Cajamarca"
+        },
+        {
+          "id": 7,
+          "nombre": "Callao"
+        },
+        {
+          "id": 8,
+          "nombre": "Cusco"
+        },
+        {
+          "id": 9,
+          "nombre": "Huancavelica"
+        },
+        {
+          "id": 10,
+          "nombre": "Huánuco"
+        }
+      ]
+    },
+    {
+      "table_name": "distrito",
+      "columns": [
+        "id",
+        "nombre",
+        "provincia_id"
+      ],
+      "sample_data": [
+        {
+          "id": 1,
+          "nombre": "Chachapoyas",
+          "provincia_id": 1
+        },
+        {
+          "id": 2,
+          "nombre": "Asunción",
+          "provincia_id": 1
+        },
+        {
+          "id": 3,
+          "nombre": "Balsas",
+          "provincia_id": 1
+        },
+        {
+          "id": 4,
+          "nombre": "Cheto",
+          "provincia_id": 1
+        },
+        {
+          "id": 5,
+          "nombre": "Chiliquin",
+          "provincia_id": 1
+        },
+        {
+          "id": 6,
+          "nombre": "Chuquibamba",
+          "provincia_id": 1
+        },
+        {
+          "id": 7,
+          "nombre": "Granada",
+          "provincia_id": 1
+        },
+        {
+          "id": 8,
+          "nombre": "Huancas",
+          "provincia_id": 1
+        },
+        {
+          "id": 9,
+          "nombre": "La Jalca",
+          "provincia_id": 1
+        },
+        {
+          "id": 10,
+          "nombre": "Leimebamba",
+          "provincia_id": 1
+        }
+      ]
+    },
+    {
+      "table_name": "docente",
+      "columns": [
+        "id",
+        "c_codfac",
+        "nom_fac",
+        "c_nomdoc",
+        "h_min",
+        "h_max",
+        "tipo",
+        "h_total",
+        "c_dnidoc",
+        "h_rectorado",
+        "v1",
+        "v2",
+        "id_funcion"
+      ],
+      "sample_data": [
+        {
+          "id": 1,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS\n",
+          "c_nomdoc": "FLORES RIVERA ITO JULIO ANTONIO",
+          "h_min": 8,
+          "h_max": 12,
+          "tipo": 0,
+          "h_total": 12.0,
+          "c_dnidoc": "43664250",
+          "h_rectorado": 12,
+          "v1": 0,
+          "v2": 0,
+          "id_funcion": 3
+        },
+        {
+          "id": 2,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS\n",
+          "c_nomdoc": "CASTRO GUZMÁN ENRIQUE ALONSO",
+          "h_min": 0,
+          "h_max": 0,
+          "tipo": 0,
+          "h_total": 0.0,
+          "c_dnidoc": "44129637",
+          "h_rectorado": 0,
+          "v1": 0,
+          "v2": 0,
+          "id_funcion": 3
+        },
+        {
+          "id": 3,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS\n",
+          "c_nomdoc": "SAMANIEGO JOAQUIN JHONNEL WILLIAMS",
+          "h_min": 6,
+          "h_max": 8,
+          "tipo": 0,
+          "h_total": 8.0,
+          "c_dnidoc": "40498127",
+          "h_rectorado": 8,
+          "v1": 0,
+          "v2": 0,
+          "id_funcion": 3
+        },
+        {
+          "id": 4,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS\n",
+          "c_nomdoc": "LUYO PACHAS LUIS RONALD",
+          "h_min": 8,
+          "h_max": 16,
+          "tipo": 0,
+          "h_total": 11.0,
+          "c_dnidoc": "42897396",
+          "h_rectorado": 16,
+          "v1": 0,
+          "v2": 0,
+          "id_funcion": 3
+        },
+        {
+          "id": 5,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS\n",
+          "c_nomdoc": "MATTA SOLIS EDUARDO PERCY",
+          "h_min": 8,
+          "h_max": 15,
+          "tipo": 0,
+          "h_total": 12.0,
+          "c_dnidoc": "42248126",
+          "h_rectorado": 15,
+          "v1": 0,
+          "v2": 0,
+          "id_funcion": 3
+        },
+        {
+          "id": 6,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS\n",
+          "c_nomdoc": "PURIZACA CURO ROXANA MARISEL",
+          "h_min": 8,
+          "h_max": 16,
+          "tipo": 0,
+          "h_total": 24.0,
+          "c_dnidoc": "02894992",
+          "h_rectorado": 16,
+          "v1": 0,
+          "v2": 0,
+          "id_funcion": 3
+        },
+        {
+          "id": 7,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS\n",
+          "c_nomdoc": "PEREZ SANCHEZ CHRISTIAN  JESUS",
+          "h_min": 8,
+          "h_max": 20,
+          "tipo": 0,
+          "h_total": 12.0,
+          "c_dnidoc": "09394947",
+          "h_rectorado": 20,
+          "v1": 0,
+          "v2": 0,
+          "id_funcion": 3
+        },
+        {
+          "id": 8,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS\n",
+          "c_nomdoc": "GONZALES MATOS MARCELO DANTE",
+          "h_min": 8,
+          "h_max": 16,
+          "tipo": 0,
+          "h_total": 13.0,
+          "c_dnidoc": "08711426",
+          "h_rectorado": 16,
+          "v1": 0,
+          "v2": 0,
+          "id_funcion": 3
+        },
+        {
+          "id": 9,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS\n",
+          "c_nomdoc": "VILLALTA HERRERA CARLOS DAVID",
+          "h_min": 8,
+          "h_max": 24,
+          "tipo": 0,
+          "h_total": 3.0,
+          "c_dnidoc": "70432387",
+          "h_rectorado": 24,
+          "v1": 0,
+          "v2": 0,
+          "id_funcion": 3
+        },
+        {
+          "id": 10,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS\n",
+          "c_nomdoc": "MELGAR ALIAGA FREUD ENRIQUE",
+          "h_min": 8,
+          "h_max": 24,
+          "tipo": 0,
+          "h_total": 20.0,
+          "c_dnidoc": "10583345",
+          "h_rectorado": 24,
+          "v1": 0,
+          "v2": 0,
+          "id_funcion": 3
+        }
+      ]
+    },
+    {
+      "table_name": "funcion_docente",
+      "columns": [
+        "id",
+        "descripcion"
+      ],
+      "sample_data": [
+        {
+          "id": 0,
+          "descripcion": "NO APLICA"
+        },
+        {
+          "id": 1,
+          "descripcion": "JEFE DE PRÁCTICA"
+        },
+        {
+          "id": 2,
+          "descripcion": "JEFE DE PRÁCTICA (TC)"
+        },
+        {
+          "id": 3,
+          "descripcion": "Director/Decano/VRA"
+        },
+        {
+          "id": 4,
+          "descripcion": "TIEMPO PARCIAL"
+        },
+        {
+          "id": 5,
+          "descripcion": "TIEMPO COMPLETO"
+        },
+        {
+          "id": 6,
+          "descripcion": "JEFE/COORDINADOR"
+        },
+        {
+          "id": 7,
+          "descripcion": "JEFE DE PRÁCTICA (Administrativo)"
+        }
+      ]
+    },
+    {
+      "table_name": "grupo_sincro",
+      "columns": [
+        "id",
+        "curso_id",
+        "padre_curso_id",
+        "tipo",
+        "shortname"
+      ],
+      "sample_data": [
+        {
+          "id": 4,
+          "curso_id": 1249,
+          "padre_curso_id": 1248,
+          "tipo": 0,
+          "shortname": "SAYM3032-1-025-N1N1N1"
+        },
+        {
+          "id": 5,
+          "curso_id": 1256,
+          "padre_curso_id": 1248,
+          "tipo": 0,
+          "shortname": "SAYM3032-1-025-N1N1N1"
+        },
+        {
+          "id": 6,
+          "curso_id": 1248,
+          "padre_curso_id": 1248,
+          "tipo": 0,
+          "shortname": "SAYM3032-1-025-N1N1N1"
+        },
+        {
+          "id": 7,
+          "curso_id": 1252,
+          "padre_curso_id": 1246,
+          "tipo": 0,
+          "shortname": "SAYM3031-1-025-N1N1N1"
+        },
+        {
+          "id": 8,
+          "curso_id": 1258,
+          "padre_curso_id": 1246,
+          "tipo": 0,
+          "shortname": "SAYM3031-1-025-N1N1N1"
+        },
+        {
+          "id": 9,
+          "curso_id": 1246,
+          "padre_curso_id": 1246,
+          "tipo": 0,
+          "shortname": "SAYM3031-1-025-N1N1N1"
+        },
+        {
+          "id": 10,
+          "curso_id": 1254,
+          "padre_curso_id": 1245,
+          "tipo": 0,
+          "shortname": "SAYM3033-1-025-N1N1N1"
+        },
+        {
+          "id": 11,
+          "curso_id": 1259,
+          "padre_curso_id": 1245,
+          "tipo": 0,
+          "shortname": "SAYM3033-1-025-N1N1N1"
+        },
+        {
+          "id": 12,
+          "curso_id": 1245,
+          "padre_curso_id": 1245,
+          "tipo": 0,
+          "shortname": "SAYM3033-1-025-N1N1N1"
+        },
+        {
+          "id": 13,
+          "curso_id": 1270,
+          "padre_curso_id": 1266,
+          "tipo": 0,
+          "shortname": "SAYM3042-1-025-N1N1"
+        }
+      ]
+    },
+    {
+      "table_name": "horario",
+      "columns": [
+        "id",
+        "dia",
+        "h_inicio",
+        "h_fin",
+        "n_horas",
+        "c_color",
+        "tipo",
+        "h_umaPlus",
+        "aula_id",
+        "docente_id",
+        "curso_id",
+        "turno_id",
+        "modalidad"
+      ],
+      "sample_data": [
+        {
+          "id": 6,
+          "dia": "Miércoles",
+          "h_inicio": "2024-01-03T18:50:00",
+          "h_fin": "2024-01-03T20:30:00",
+          "n_horas": 2.0,
+          "c_color": "#3788d8",
+          "tipo": "Teoría",
+          "h_umaPlus": 1.0,
+          "aula_id": null,
+          "docente_id": 33,
+          "curso_id": 1175,
+          "turno_id": 220,
+          "modalidad": "pre"
+        },
+        {
+          "id": 7,
+          "dia": "Miércoles",
+          "h_inicio": "2024-01-03T20:30:00",
+          "h_fin": "2024-01-03T22:10:00",
+          "n_horas": 2.0,
+          "c_color": "#28a745",
+          "tipo": "Práctica",
+          "h_umaPlus": 1.0,
+          "aula_id": null,
+          "docente_id": 33,
+          "curso_id": 1175,
+          "turno_id": 220,
+          "modalidad": "pre"
+        },
+        {
+          "id": 9,
+          "dia": "Miércoles",
+          "h_inicio": "2024-01-03T22:10:00",
+          "h_fin": "2024-01-03T23:00:00",
+          "n_horas": 1.0,
+          "c_color": "#3788d8",
+          "tipo": "Teoría",
+          "h_umaPlus": 1.0,
+          "aula_id": null,
+          "docente_id": 33,
+          "curso_id": 1176,
+          "turno_id": 220,
+          "modalidad": "pre"
+        },
+        {
+          "id": 10,
+          "dia": "Miércoles",
+          "h_inicio": "2024-01-03T23:00:00",
+          "h_fin": "2024-01-04T00:40:00",
+          "n_horas": 2.0,
+          "c_color": "#28a745",
+          "tipo": "Práctica",
+          "h_umaPlus": 1.0,
+          "aula_id": null,
+          "docente_id": 33,
+          "curso_id": 1176,
+          "turno_id": 220,
+          "modalidad": "pre"
+        },
+        {
+          "id": 13,
+          "dia": "Lunes",
+          "h_inicio": "2024-01-01T13:50:00",
+          "h_fin": "2024-01-01T16:20:00",
+          "n_horas": 3.0,
+          "c_color": "#7E22CE",
+          "tipo": "Teoría",
+          "h_umaPlus": null,
+          "aula_id": null,
+          "docente_id": 33,
+          "curso_id": 1032,
+          "turno_id": 193,
+          "modalidad": "tep"
+        },
+        {
+          "id": 15,
+          "dia": "Lunes",
+          "h_inicio": "2024-01-01T16:20:00",
+          "h_fin": "2024-01-01T18:50:00",
+          "n_horas": 3.0,
+          "c_color": "#3788d8",
+          "tipo": "Teoría",
+          "h_umaPlus": null,
+          "aula_id": null,
+          "docente_id": 33,
+          "curso_id": 1034,
+          "turno_id": 193,
+          "modalidad": "pre"
+        },
+        {
+          "id": 16,
+          "dia": "Lunes",
+          "h_inicio": "2024-01-01T20:30:00",
+          "h_fin": "2024-01-02T00:40:00",
+          "n_horas": 5.0,
+          "c_color": "#7E22CE",
+          "tipo": "Teoría",
+          "h_umaPlus": null,
+          "aula_id": null,
+          "docente_id": 33,
+          "curso_id": 1037,
+          "turno_id": 193,
+          "modalidad": "tep"
+        },
+        {
+          "id": 17,
+          "dia": "Lunes",
+          "h_inicio": "2024-01-01T18:50:00",
+          "h_fin": "2024-01-01T20:30:00",
+          "n_horas": 2.0,
+          "c_color": "#28a745",
+          "tipo": "Práctica",
+          "h_umaPlus": null,
+          "aula_id": null,
+          "docente_id": 33,
+          "curso_id": 1034,
+          "turno_id": 193,
+          "modalidad": "pre"
+        },
+        {
+          "id": 18,
+          "dia": "Jueves",
+          "h_inicio": "2024-01-04T22:10:00",
+          "h_fin": "2024-01-04T23:00:00",
+          "n_horas": 1.0,
+          "c_color": "#3788d8",
+          "tipo": "Teoría",
+          "h_umaPlus": null,
+          "aula_id": null,
+          "docente_id": 4,
+          "curso_id": 1033,
+          "turno_id": 193,
+          "modalidad": "vir"
+        },
+        {
+          "id": 19,
+          "dia": "Jueves",
+          "h_inicio": "2024-01-04T23:00:00",
+          "h_fin": "2024-01-05T00:40:00",
+          "n_horas": 2.0,
+          "c_color": "#28a745",
+          "tipo": "Práctica",
+          "h_umaPlus": null,
+          "aula_id": null,
+          "docente_id": 4,
+          "curso_id": 1033,
+          "turno_id": 193,
+          "modalidad": "vir"
+        }
+      ]
+    },
+    {
+      "table_name": "item",
+      "columns": [
+        "id",
+        "modulo_id",
+        "nombre",
+        "codigo",
+        "createdAt",
+        "updatedAt"
+      ],
+      "sample_data": [
+        {
+          "id": 1,
+          "modulo_id": 1,
+          "nombre": "Lista de usuarios",
+          "codigo": "1.1",
+          "createdAt": "2025-05-29T15:28:53",
+          "updatedAt": "2025-05-29T15:28:53"
+        },
+        {
+          "id": 2,
+          "modulo_id": 1,
+          "nombre": "Permisos de usuarios",
+          "codigo": "1.2",
+          "createdAt": "2025-05-29T15:28:53",
+          "updatedAt": "2025-05-29T15:28:53"
+        },
+        {
+          "id": 3,
+          "modulo_id": 2,
+          "nombre": "Asignar Horarios",
+          "codigo": "2.1",
+          "createdAt": "2025-05-29T15:28:53",
+          "updatedAt": "2025-05-29T15:28:53"
+        },
+        {
+          "id": 4,
+          "modulo_id": 2,
+          "nombre": "Reporte docente",
+          "codigo": "2.2",
+          "createdAt": "2025-05-29T15:28:53",
+          "updatedAt": "2025-05-29T15:28:53"
+        },
+        {
+          "id": 5,
+          "modulo_id": 2,
+          "nombre": "Reporte Aula",
+          "codigo": "2.3",
+          "createdAt": "2025-05-29T15:28:53",
+          "updatedAt": "2025-05-29T15:28:53"
+        },
+        {
+          "id": 6,
+          "modulo_id": 2,
+          "nombre": "Definir cursos transversales",
+          "codigo": "2.4",
+          "createdAt": "2025-05-29T15:28:53",
+          "updatedAt": "2025-05-29T15:28:53"
+        },
+        {
+          "id": 7,
+          "modulo_id": 2,
+          "nombre": "Definir cursos agrupados",
+          "codigo": "2.5",
+          "createdAt": "2025-05-29T15:28:53",
+          "updatedAt": "2025-05-29T15:28:53"
+        },
+        {
+          "id": 8,
+          "modulo_id": 2,
+          "nombre": "Agregar Periodo",
+          "codigo": "2.6",
+          "createdAt": "2025-05-29T15:28:53",
+          "updatedAt": "2025-05-29T15:28:53"
+        },
+        {
+          "id": 9,
+          "modulo_id": 3,
+          "nombre": "Asignar Horarios",
+          "codigo": "3.1",
+          "createdAt": "2025-05-29T15:28:53",
+          "updatedAt": "2025-05-29T15:28:53"
+        },
+        {
+          "id": 10,
+          "modulo_id": 3,
+          "nombre": "Reporte Aula",
+          "codigo": "3.2",
+          "createdAt": "2025-05-29T15:28:53",
+          "updatedAt": "2025-05-29T15:28:53"
+        }
+      ]
+    },
+    {
+      "table_name": "log",
+      "columns": [
+        "id",
+        "user_id",
+        "entidad",
+        "accion",
+        "descripcion",
+        "before",
+        "after",
+        "ip",
+        "createdAt"
+      ],
+      "sample_data": [
+        {
+          "id": 1,
+          "user_id": 1,
+          "entidad": "permission",
+          "accion": "UPDATE",
+          "descripcion": "Se actualizaron los permisos del usuario con ID 1",
+          "before": "[{\"id\": 1, \"estado\": \"A\", \"itemId\": 1, \"userId\": 1, \"createdAt\": \"2025-05-29T20:28:53.000Z\", \"updatedAt\": \"2025-05-29T20:28:53.000Z\"}, {\"id\": 2, \"estado\": \"A\", \"itemId\": 2, \"userId\": 1, \"createdAt\": \"2025-05-29T20:28:53.000Z\", \"updatedAt\": \"2025-05-29T20:28:53.000Z\"}]",
+          "after": "[{\"id\": 1, \"estado\": \"A\", \"itemId\": 1, \"userId\": 1, \"createdAt\": \"2025-05-29T20:28:53.000Z\", \"updatedAt\": \"2025-05-29T20:28:53.000Z\"}, {\"id\": 2, \"estado\": \"A\", \"itemId\": 2, \"userId\": 1, \"createdAt\": \"2025-05-29T20:28:53.000Z\", \"updatedAt\": \"2025-05-29T20:28:53.000Z\"}, {\"id\": 3, \"estado\": \"A\", \"itemId\": 7, \"userId\": 1, \"createdAt\": null, \"updatedAt\": \"2025-05-29T20:32:40.000Z\"}, {\"id\": 4, \"estado\": \"A\", \"itemId\": 3, \"userId\": 1, \"createdAt\": null, \"updatedAt\": \"2025-05-29T20:32:40.000Z\"}, {\"id\": 5, \"estado\": \"A\", \"itemId\": 4, \"userId\": 1, \"createdAt\": null, \"updatedAt\": \"2025-05-29T20:32:40.000Z\"}, {\"id\": 6, \"estado\": \"A\", \"itemId\": 8, \"userId\": 1, \"createdAt\": null, \"updatedAt\": \"2025-05-29T20:32:40.000Z\"}, {\"id\": 7, \"estado\": \"A\", \"itemId\": 5, \"userId\": 1, \"createdAt\": null, \"updatedAt\": \"2025-05-29T20:32:40.000Z\"}, {\"id\": 8, \"estado\": \"A\", \"itemId\": 6, \"userId\": 1, \"createdAt\": null, \"updatedAt\": \"2025-05-29T20:32:40.000Z\"}, {\"id\": 9, \"estado\": \"A\", \"itemId\": 10, \"userId\": 1, \"createdAt\": null, \"updatedAt\": \"2025-05-29T20:32:40.000Z\"}, {\"id\": 10, \"estado\": \"A\", \"itemId\": 9, \"userId\": 1, \"createdAt\": null, \"updatedAt\": \"2025-05-29T20:32:40.000Z\"}, {\"id\": 11, \"estado\": \"A\", \"itemId\": 11, \"userId\": 1, \"createdAt\": null, \"updatedAt\": \"2025-05-29T20:32:40.000Z\"}, {\"id\": 12, \"estado\": \"A\", \"itemId\": 12, \"userId\": 1, \"createdAt\": null, \"updatedAt\": \"2025-05-29T20:32:40.000Z\"}]",
+          "ip": null,
+          "createdAt": "2025-05-29T20:32:39.696000"
+        },
+        {
+          "id": 2,
+          "user_id": 1,
+          "entidad": "user",
+          "accion": "CREATE",
+          "descripcion": "Se creo user",
+          "before": "{}",
+          "after": "{\"id\": 2, \"email\": \"luis.luyo@uma.edu.pe\", \"grado\": \"Director\", \"estado\": \"A\", \"genero\": \"M\", \"nombre\": \"Luis\", \"apellido\": \"Luyo\", \"googleId\": null, \"createdAt\": \"2025-05-29T20:34:03.103Z\", \"updatedAt\": \"2025-05-29T20:34:03.103Z\", \"microsoftId\": null, \"authProvider\": \"LOCAL\"}",
+          "ip": null,
+          "createdAt": "2025-05-29T20:34:03.110000"
+        },
+        {
+          "id": 3,
+          "user_id": 1,
+          "entidad": "user",
+          "accion": "CREATE",
+          "descripcion": "Se creo user",
+          "before": "{}",
+          "after": "{\"id\": 3, \"email\": \"marcelo.gonzales@uma.edu.pe\", \"grado\": \"Direcctor\", \"estado\": \"A\", \"genero\": \"M\", \"nombre\": \"Marcelo \", \"apellido\": \"Gonzales\", \"googleId\": null, \"createdAt\": \"2025-05-29T20:34:42.801Z\", \"updatedAt\": \"2025-05-29T20:34:42.801Z\", \"microsoftId\": null, \"authProvider\": \"LOCAL\"}",
+          "ip": null,
+          "createdAt": "2025-05-29T20:34:42.813000"
+        },
+        {
+          "id": 4,
+          "user_id": 1,
+          "entidad": "user",
+          "accion": "CREATE",
+          "descripcion": "Se creo user",
+          "before": "{}",
+          "after": "{\"id\": 4, \"email\": \"christian.perez@uma.edu.pe\", \"grado\": \"Director\", \"estado\": \"A\", \"genero\": \"M\", \"nombre\": \"Christian \", \"apellido\": \"Pérez\", \"googleId\": null, \"createdAt\": \"2025-05-29T20:35:15.572Z\", \"updatedAt\": \"2025-05-29T20:35:15.572Z\", \"microsoftId\": null, \"authProvider\": \"LOCAL\"}",
+          "ip": null,
+          "createdAt": "2025-05-29T20:35:15.580000"
+        },
+        {
+          "id": 5,
+          "user_id": 1,
+          "entidad": "user",
+          "accion": "CREATE",
+          "descripcion": "Se creo user",
+          "before": "{}",
+          "after": "{\"id\": 5, \"email\": \"ito.flores@uma.edu.pe\", \"grado\": \"Director\", \"estado\": \"A\", \"genero\": \"M\", \"nombre\": \"Ito \", \"apellido\": \"Flores\", \"googleId\": null, \"createdAt\": \"2025-05-29T20:35:47.126Z\", \"updatedAt\": \"2025-05-29T20:35:47.126Z\", \"microsoftId\": null, \"authProvider\": \"LOCAL\"}",
+          "ip": null,
+          "createdAt": "2025-05-29T20:35:47.136000"
+        },
+        {
+          "id": 6,
+          "user_id": 1,
+          "entidad": "user",
+          "accion": "CREATE",
+          "descripcion": "Se creo user",
+          "before": "{}",
+          "after": "{\"id\": 6, \"email\": \"roxana.purizaca@uma.edu.pe\", \"grado\": \"Director\", \"estado\": \"A\", \"genero\": \"F\", \"nombre\": \"Roxana \", \"apellido\": \"Purizaca\", \"googleId\": null, \"createdAt\": \"2025-05-29T20:36:52.630Z\", \"updatedAt\": \"2025-05-29T20:36:52.630Z\", \"microsoftId\": null, \"authProvider\": \"LOCAL\"}",
+          "ip": null,
+          "createdAt": "2025-05-29T20:36:52.639000"
+        },
+        {
+          "id": 7,
+          "user_id": 1,
+          "entidad": "user",
+          "accion": "CREATE",
+          "descripcion": "Se creo user",
+          "before": "{}",
+          "after": "{\"id\": 7, \"email\": \"freud.melgar@uma.edu.pe\", \"grado\": \"Director\", \"estado\": \"A\", \"genero\": \"M\", \"nombre\": \"Freud \", \"apellido\": \"Melgar\", \"googleId\": null, \"createdAt\": \"2025-05-29T20:37:47.004Z\", \"updatedAt\": \"2025-05-29T20:37:47.004Z\", \"microsoftId\": null, \"authProvider\": \"LOCAL\"}",
+          "ip": null,
+          "createdAt": "2025-05-29T20:37:47.012000"
+        },
+        {
+          "id": 8,
+          "user_id": 1,
+          "entidad": "user",
+          "accion": "CREATE",
+          "descripcion": "Se creo user",
+          "before": "{}",
+          "after": "{\"id\": 8, \"email\": \"carlos.villalta@uma.edu.pe\", \"grado\": \"Director\", \"estado\": \"A\", \"genero\": \"M\", \"nombre\": \"Carlos \", \"apellido\": \"Villalta\", \"googleId\": null, \"createdAt\": \"2025-05-29T20:38:33.924Z\", \"updatedAt\": \"2025-05-29T20:38:33.924Z\", \"microsoftId\": null, \"authProvider\": \"LOCAL\"}",
+          "ip": null,
+          "createdAt": "2025-05-29T20:38:33.930000"
+        },
+        {
+          "id": 9,
+          "user_id": 1,
+          "entidad": "user",
+          "accion": "CREATE",
+          "descripcion": "Se creo user",
+          "before": "{}",
+          "after": "{\"id\": 9, \"email\": \"jhonnel.samaniego@uma.edu.pe\", \"grado\": \"Decano\", \"estado\": \"A\", \"genero\": \"M\", \"nombre\": \"Jhonnel \", \"apellido\": \"Samaniego\", \"googleId\": null, \"createdAt\": \"2025-05-29T20:39:39.044Z\", \"updatedAt\": \"2025-05-29T20:39:39.044Z\", \"microsoftId\": null, \"authProvider\": \"LOCAL\"}",
+          "ip": null,
+          "createdAt": "2025-05-29T20:39:39.050000"
+        },
+        {
+          "id": 10,
+          "user_id": 1,
+          "entidad": "user",
+          "accion": "CREATE",
+          "descripcion": "Se creo user",
+          "before": "{}",
+          "after": "{\"id\": 10, \"email\": \"wester.zela@uma.edu.pe\", \"grado\": \"Decano\", \"estado\": \"A\", \"genero\": \"M\", \"nombre\": \"Wester \", \"apellido\": \"Zela \", \"googleId\": null, \"createdAt\": \"2025-05-29T20:40:14.029Z\", \"updatedAt\": \"2025-05-29T20:40:14.029Z\", \"microsoftId\": null, \"authProvider\": \"LOCAL\"}",
+          "ip": null,
+          "createdAt": "2025-05-29T20:40:14.036000"
+        }
+      ]
+    },
+    {
+      "table_name": "modulo",
+      "columns": [
+        "id",
+        "nombre",
+        "codigo",
+        "icono",
+        "estado",
+        "createdAt",
+        "updatedAt"
+      ],
+      "sample_data": [
+        {
+          "id": 1,
+          "nombre": "Gestión Usuario",
+          "codigo": "1",
+          "icono": null,
+          "estado": "A",
+          "createdAt": "2025-05-29T15:28:53",
+          "updatedAt": "2025-05-29T15:28:53"
+        },
+        {
+          "id": 2,
+          "nombre": "Asignar Horarios COA",
+          "codigo": "2",
+          "icono": null,
+          "estado": "A",
+          "createdAt": "2025-05-29T15:28:53",
+          "updatedAt": "2025-05-29T15:28:53"
+        },
+        {
+          "id": 3,
+          "nombre": "Asignar Horarios Director",
+          "codigo": "3",
+          "icono": null,
+          "estado": "A",
+          "createdAt": "2025-05-29T15:28:53",
+          "updatedAt": "2025-05-29T15:28:53"
+        },
+        {
+          "id": 4,
+          "nombre": "Docente",
+          "codigo": "4",
+          "icono": null,
+          "estado": "A",
+          "createdAt": "2025-05-29T15:28:53",
+          "updatedAt": "2025-05-29T15:28:53"
+        }
+      ]
+    },
+    {
+      "table_name": "periodo",
+      "columns": [
+        "n_codper",
+        "f_cierre"
+      ],
+      "sample_data": [
+        {
+          "n_codper": 20241,
+          "f_cierre": "2025-01-01T00:00:00"
+        },
+        {
+          "n_codper": 20242,
+          "f_cierre": "2024-12-30T00:00:00"
+        },
+        {
+          "n_codper": 20251,
+          "f_cierre": "2025-06-01T00:00:00"
+        },
+        {
+          "n_codper": 20252,
+          "f_cierre": "2027-06-01T00:00:00"
+        },
+        {
+          "n_codper": 20261,
+          "f_cierre": "2026-09-09T00:00:00"
+        },
+        {
+          "n_codper": 20262,
+          "f_cierre": "2026-12-11T00:00:00"
+        }
+      ]
+    },
+    {
+      "table_name": "permission",
+      "columns": [
+        "id",
+        "user_id",
+        "item_id",
+        "estado",
+        "createdAt",
+        "updatedAt"
+      ],
+      "sample_data": [
+        {
+          "id": 1,
+          "user_id": 1,
+          "item_id": 1,
+          "estado": "A",
+          "createdAt": "2025-05-29T15:28:53",
+          "updatedAt": "2025-05-29T15:28:53"
+        },
+        {
+          "id": 2,
+          "user_id": 1,
+          "item_id": 2,
+          "estado": "A",
+          "createdAt": "2025-05-29T15:28:53",
+          "updatedAt": "2025-05-29T15:28:53"
+        },
+        {
+          "id": 3,
+          "user_id": 1,
+          "item_id": 7,
+          "estado": "A",
+          "createdAt": null,
+          "updatedAt": "2025-05-29T15:32:40"
+        },
+        {
+          "id": 4,
+          "user_id": 1,
+          "item_id": 3,
+          "estado": "A",
+          "createdAt": null,
+          "updatedAt": "2025-05-29T15:32:40"
+        },
+        {
+          "id": 5,
+          "user_id": 1,
+          "item_id": 4,
+          "estado": "A",
+          "createdAt": null,
+          "updatedAt": "2025-05-29T15:32:40"
+        },
+        {
+          "id": 6,
+          "user_id": 1,
+          "item_id": 8,
+          "estado": "A",
+          "createdAt": null,
+          "updatedAt": "2025-05-29T15:32:40"
+        },
+        {
+          "id": 7,
+          "user_id": 1,
+          "item_id": 5,
+          "estado": "A",
+          "createdAt": null,
+          "updatedAt": "2025-05-29T15:32:40"
+        },
+        {
+          "id": 8,
+          "user_id": 1,
+          "item_id": 6,
+          "estado": "A",
+          "createdAt": null,
+          "updatedAt": "2025-05-29T15:32:40"
+        },
+        {
+          "id": 9,
+          "user_id": 1,
+          "item_id": 10,
+          "estado": "A",
+          "createdAt": null,
+          "updatedAt": "2025-05-29T15:32:40"
+        },
+        {
+          "id": 10,
+          "user_id": 1,
+          "item_id": 9,
+          "estado": "A",
+          "createdAt": null,
+          "updatedAt": "2025-05-29T15:32:40"
+        }
+      ]
+    },
+    {
+      "table_name": "provincia",
+      "columns": [
+        "id",
+        "nombre",
+        "departamento_id"
+      ],
+      "sample_data": [
+        {
+          "id": 1,
+          "nombre": "Chachapoyas",
+          "departamento_id": 1
+        },
+        {
+          "id": 2,
+          "nombre": "Bagua",
+          "departamento_id": 1
+        },
+        {
+          "id": 3,
+          "nombre": "Bongará",
+          "departamento_id": 1
+        },
+        {
+          "id": 4,
+          "nombre": "Condorcanqui",
+          "departamento_id": 1
+        },
+        {
+          "id": 5,
+          "nombre": "Luya",
+          "departamento_id": 1
+        },
+        {
+          "id": 6,
+          "nombre": "Rodríguez de Mendoza",
+          "departamento_id": 1
+        },
+        {
+          "id": 7,
+          "nombre": "Utcubamba",
+          "departamento_id": 1
+        },
+        {
+          "id": 8,
+          "nombre": "Huaraz",
+          "departamento_id": 2
+        },
+        {
+          "id": 9,
+          "nombre": "Aija",
+          "departamento_id": 2
+        },
+        {
+          "id": 10,
+          "nombre": "Antonio Raymondi",
+          "departamento_id": 2
+        }
+      ]
+    },
+    {
+      "table_name": "turno",
+      "columns": [
+        "id",
+        "n_codper",
+        "n_codpla",
+        "c_codfac",
+        "nom_fac",
+        "c_codesp",
+        "nomesp",
+        "c_grpcur",
+        "c_codmod",
+        "c_nommod",
+        "n_ciclo",
+        "estado",
+        "subido_sigu"
+      ],
+      "sample_data": [
+        {
+          "id": 186,
+          "n_codper": 20252,
+          "n_codpla": 2025,
+          "c_codfac": "S",
+          "nom_fac": "CIENCIAS DE LA SALUD",
+          "c_codesp": "S1",
+          "nomesp": "ENFERMERÍA",
+          "c_grpcur": "M1",
+          "c_codmod": 1,
+          "c_nommod": "Presencial",
+          "n_ciclo": 5,
+          "estado": 0,
+          "subido_sigu": 1
+        },
+        {
+          "id": 187,
+          "n_codper": 20252,
+          "n_codpla": 2025,
+          "c_codfac": "S",
+          "nom_fac": "CIENCIAS DE LA SALUD",
+          "c_codesp": "S1",
+          "nomesp": "ENFERMERÍA",
+          "c_grpcur": "N1",
+          "c_codmod": 1,
+          "c_nommod": "Presencial",
+          "n_ciclo": 5,
+          "estado": 0,
+          "subido_sigu": 1
+        },
+        {
+          "id": 189,
+          "n_codper": 20252,
+          "n_codpla": 2025,
+          "c_codfac": "S",
+          "nom_fac": "CIENCIAS DE LA SALUD",
+          "c_codesp": "S2",
+          "nomesp": "FARMACIA Y BIOQUÍMICA",
+          "c_grpcur": "M3",
+          "c_codmod": 2,
+          "c_nommod": "Semipresencial",
+          "n_ciclo": 7,
+          "estado": 1,
+          "subido_sigu": 1
+        },
+        {
+          "id": 190,
+          "n_codper": 20252,
+          "n_codpla": 2025,
+          "c_codfac": "S",
+          "nom_fac": "CIENCIAS DE LA SALUD",
+          "c_codesp": "S1",
+          "nomesp": "ENFERMERÍA",
+          "c_grpcur": "M3",
+          "c_codmod": 2,
+          "c_nommod": "Semipresencial",
+          "n_ciclo": 7,
+          "estado": 1,
+          "subido_sigu": 1
+        },
+        {
+          "id": 191,
+          "n_codper": 20252,
+          "n_codpla": 2025,
+          "c_codfac": "E",
+          "nom_fac": "INGENIERIA Y NEGOCIOS",
+          "c_codesp": "E4",
+          "nomesp": "ADMINISTRACIÓN Y NEGOCIOS INTERNACIONALES",
+          "c_grpcur": "N1",
+          "c_codmod": 2,
+          "c_nommod": "Semipresencial",
+          "n_ciclo": 7,
+          "estado": 1,
+          "subido_sigu": 1
+        },
+        {
+          "id": 192,
+          "n_codper": 20252,
+          "n_codpla": 2025,
+          "c_codfac": "S",
+          "nom_fac": "CIENCIAS DE LA SALUD",
+          "c_codesp": "S3",
+          "nomesp": "NUTRICIÓN Y DIETÉTICA",
+          "c_grpcur": "M1",
+          "c_codmod": 2,
+          "c_nommod": "Semipresencial",
+          "n_ciclo": 3,
+          "estado": 1,
+          "subido_sigu": 1
+        },
+        {
+          "id": 193,
+          "n_codper": 20252,
+          "n_codpla": 2025,
+          "c_codfac": "S",
+          "nom_fac": "CIENCIAS DE LA SALUD",
+          "c_codesp": "S3",
+          "nomesp": "NUTRICIÓN Y DIETÉTICA",
+          "c_grpcur": "M1",
+          "c_codmod": 1,
+          "c_nommod": "Presencial",
+          "n_ciclo": 4,
+          "estado": 1,
+          "subido_sigu": 1
+        },
+        {
+          "id": 194,
+          "n_codper": 20252,
+          "n_codpla": 2025,
+          "c_codfac": "S",
+          "nom_fac": "CIENCIAS DE LA SALUD",
+          "c_codesp": "S3",
+          "nomesp": "NUTRICIÓN Y DIETÉTICA",
+          "c_grpcur": "M1",
+          "c_codmod": 2,
+          "c_nommod": "Semipresencial",
+          "n_ciclo": 4,
+          "estado": 1,
+          "subido_sigu": 1
+        },
+        {
+          "id": 195,
+          "n_codper": 20252,
+          "n_codpla": 2025,
+          "c_codfac": "S",
+          "nom_fac": "CIENCIAS DE LA SALUD",
+          "c_codesp": "S6",
+          "nomesp": "TECNOLOGÍA MÉDICA EN LABORATORIO CLÍNICO Y ANATOMÍA PATOLÓGICA",
+          "c_grpcur": "N1",
+          "c_codmod": 1,
+          "c_nommod": "Presencial",
+          "n_ciclo": 5,
+          "estado": 0,
+          "subido_sigu": 1
+        },
+        {
+          "id": 198,
+          "n_codper": 20252,
+          "n_codpla": 2025,
+          "c_codfac": "S",
+          "nom_fac": "CIENCIAS DE LA SALUD",
+          "c_codesp": "S4",
+          "nomesp": "PSICOLOGÍA",
+          "c_grpcur": "M1",
+          "c_codmod": 2,
+          "c_nommod": "Semipresencial",
+          "n_ciclo": 3,
+          "estado": 1,
+          "subido_sigu": 1
+        }
+      ]
+    },
+    {
+      "table_name": "user",
+      "columns": [
+        "id",
+        "nombre",
+        "apellido",
+        "genero",
+        "grado",
+        "estado",
+        "email",
+        "password",
+        "googleId",
+        "microsoftId",
+        "authProvider",
+        "createdAt",
+        "updatedAt"
+      ],
+      "sample_data": [
+        {
+          "id": 1,
+          "nombre": "ti",
+          "apellido": "ti",
+          "genero": "M",
+          "grado": "tec",
+          "estado": "A",
+          "email": "ti@uma.edu.pe",
+          "password": "$argon2id$v=19$m=65536,t=3,p=4$39haPqKPDAWBaCAOaudVuA$IaeBNjUp7UsL6wU6TuEsLf0grYgacAqRNpZqE0mL/Sw",
+          "googleId": null,
+          "microsoftId": null,
+          "authProvider": "LOCAL",
+          "createdAt": "2025-05-29T20:28:52.770000",
+          "updatedAt": "2025-05-29T20:28:52.770000"
+        },
+        {
+          "id": 2,
+          "nombre": "Luis",
+          "apellido": "Luyo",
+          "genero": "M",
+          "grado": "Director",
+          "estado": "A",
+          "email": "luis.luyo@uma.edu.pe",
+          "password": "$argon2id$v=19$m=65536,t=3,p=4$0EzBQwxAXrbjL48BobNPQA$JXx0/zkTTGoiB/95omZuNhoni2ykDuyNB20n+n5iuas",
+          "googleId": null,
+          "microsoftId": null,
+          "authProvider": "LOCAL",
+          "createdAt": "2025-05-29T20:34:03.103000",
+          "updatedAt": "2025-05-29T20:34:03.103000"
+        },
+        {
+          "id": 3,
+          "nombre": "Marcelo ",
+          "apellido": "Gonzales",
+          "genero": "M",
+          "grado": "Direcctor",
+          "estado": "A",
+          "email": "marcelo.gonzales@uma.edu.pe",
+          "password": "$argon2id$v=19$m=65536,t=3,p=4$YFmkDpHPUddKIfjCZrjIoA$KJSo9as0fXvSxzqGWCAi6t1XSWz2d6YW6ttg6JEQj70",
+          "googleId": null,
+          "microsoftId": null,
+          "authProvider": "LOCAL",
+          "createdAt": "2025-05-29T20:34:42.801000",
+          "updatedAt": "2025-05-29T20:34:42.801000"
+        },
+        {
+          "id": 4,
+          "nombre": "Christian ",
+          "apellido": "Pérez",
+          "genero": "M",
+          "grado": "Director",
+          "estado": "A",
+          "email": "christian.perez@uma.edu.pe",
+          "password": "$argon2id$v=19$m=65536,t=3,p=4$fPeKL8R8tC75OZEUzUFU1Q$ln+IJugt+Mhes83ElD+DEtSb+mj20P0EsaQNoT0u1t0",
+          "googleId": null,
+          "microsoftId": null,
+          "authProvider": "LOCAL",
+          "createdAt": "2025-05-29T20:35:15.572000",
+          "updatedAt": "2025-05-29T20:35:15.572000"
+        },
+        {
+          "id": 5,
+          "nombre": "Ito ",
+          "apellido": "Flores",
+          "genero": "M",
+          "grado": "Director",
+          "estado": "A",
+          "email": "ito.flores@uma.edu.pe",
+          "password": "$argon2id$v=19$m=65536,t=3,p=4$+J3PGcD/4HdD7vgyNerkvQ$KaU5nYgOgwCIJ8Foxmo1RFgFkvFKNHy6C88dRr4EtEQ",
+          "googleId": null,
+          "microsoftId": null,
+          "authProvider": "LOCAL",
+          "createdAt": "2025-05-29T20:35:47.126000",
+          "updatedAt": "2025-05-29T20:35:47.126000"
+        },
+        {
+          "id": 6,
+          "nombre": "Roxana ",
+          "apellido": "Purizaca",
+          "genero": "F",
+          "grado": "Director",
+          "estado": "A",
+          "email": "roxana.purizaca@uma.edu.pe",
+          "password": "$argon2id$v=19$m=65536,t=3,p=4$9BzBDLKeBf00O/bnnse/+g$bDkw1ZJHpJBtJ1KfwQFfWIf97PLVJ9HmVhoJAwn5Btg",
+          "googleId": null,
+          "microsoftId": null,
+          "authProvider": "LOCAL",
+          "createdAt": "2025-05-29T20:36:52.630000",
+          "updatedAt": "2025-05-29T20:36:52.630000"
+        },
+        {
+          "id": 7,
+          "nombre": "Freud ",
+          "apellido": "Melgar",
+          "genero": "M",
+          "grado": "Director",
+          "estado": "A",
+          "email": "freud.melgar@uma.edu.pe",
+          "password": "$argon2id$v=19$m=65536,t=3,p=4$3uYkolYYarxZ7k8DM2xwiw$DSWyinvEwpEA1/FoSk9GLJKGpsTktaFuxD1j4bTyqmM",
+          "googleId": null,
+          "microsoftId": null,
+          "authProvider": "LOCAL",
+          "createdAt": "2025-05-29T20:37:47.004000",
+          "updatedAt": "2025-05-29T20:37:47.004000"
+        },
+        {
+          "id": 8,
+          "nombre": "Carlos ",
+          "apellido": "Villalta",
+          "genero": "M",
+          "grado": "Director",
+          "estado": "A",
+          "email": "carlos.villalta@uma.edu.pe",
+          "password": "$argon2id$v=19$m=65536,t=3,p=4$OtC1VXdwFiAHDsg807WD5Q$QaY7b/ZCP92Y/hZrf18NQSCOvPUF+NRS4CPvtng5xes",
+          "googleId": null,
+          "microsoftId": null,
+          "authProvider": "LOCAL",
+          "createdAt": "2025-05-29T20:38:33.924000",
+          "updatedAt": "2025-05-29T20:38:33.924000"
+        },
+        {
+          "id": 9,
+          "nombre": "Jhonnel ",
+          "apellido": "Samaniego",
+          "genero": "M",
+          "grado": "Decano",
+          "estado": "A",
+          "email": "jhonnel.samaniego@uma.edu.pe",
+          "password": "$argon2id$v=19$m=65536,t=3,p=4$YJ5tWI3xsgZHcIBydlrd4w$INIeJrNM4jpiyZIcORI7pkAw1bNin3uxXejdKkXq7Vo",
+          "googleId": null,
+          "microsoftId": null,
+          "authProvider": "LOCAL",
+          "createdAt": "2025-05-29T20:39:39.044000",
+          "updatedAt": "2025-06-27T17:49:25.996000"
+        },
+        {
+          "id": 10,
+          "nombre": "Wester ",
+          "apellido": "Zela ",
+          "genero": "M",
+          "grado": "Decano",
+          "estado": "A",
+          "email": "wester.zela@uma.edu.pe",
+          "password": "$argon2id$v=19$m=65536,t=3,p=4$JKbGDHKV9tOxPl7e1+154w$pCyr98ml+ApR3E4AOZMhepSfBgDz82jm3lfJYNb/K6U",
+          "googleId": null,
+          "microsoftId": null,
+          "authProvider": "LOCAL",
+          "createdAt": "2025-05-29T20:40:14.029000",
+          "updatedAt": "2025-05-29T20:40:14.029000"
+        }
+      ]
+    }
+  ]
+}
