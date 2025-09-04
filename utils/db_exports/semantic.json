@@ -1,0 +1,204 @@
+{
+  "database": "db_horarios_dev",
+  "semantic_context": {
+    "asistencia": {
+      "meaning": "Tracks teacher attendance records in classrooms.",
+      "real_world_use": "Monitors when teachers enter and leave classrooms.",
+      "question_examples": [
+        "Which teachers were present on a given date?",
+        "How long did a teacher stay in class?"
+      ],
+      "insight_examples": [
+        "Identify late arrivals or early exits.",
+        "Measure compliance with scheduled hours."
+      ]
+    },
+    "aula": {
+      "meaning": "Represents physical classrooms in the university.",
+      "real_world_use": "Links courses and schedules to specific rooms.",
+      "question_examples": [
+        "Which classrooms are used most frequently?",
+        "What is the capacity of each classroom?"
+      ],
+      "insight_examples": [
+        "Helps optimize classroom allocation.",
+        "Detects overcrowding or underuse."
+      ]
+    },
+    "curso": {
+      "meaning": "Stores details about academic courses.",
+      "real_world_use": "Core entity for linking teachers, programs, and schedules.",
+      "question_examples": [
+        "Which courses belong to Computer Science?",
+        "Which courses does Professor X teach?"
+      ],
+      "insight_examples": [
+        "Course popularity can be tracked via enrollments.",
+        "Some courses may require more teachers."
+      ]
+    },
+    "docente": {
+      "meaning": "Contains teacher information.",
+      "real_world_use": "Manages teacher assignments and attendance.",
+      "question_examples": [
+        "Which teachers are assigned to a specific program?",
+        "How many hours per week does a teacher work?"
+      ],
+      "insight_examples": [
+        "Workload balancing across teachers.",
+        "Frequent absences impact student learning."
+      ]
+    },
+    "horario": {
+      "meaning": "Represents schedules for courses, teachers, and classrooms.",
+      "real_world_use": "Defines when and where classes take place.",
+      "question_examples": [
+        "What is the schedule for Course X?",
+        "Which classrooms are double-booked?"
+      ],
+      "insight_examples": [
+        "Detect scheduling conflicts.",
+        "Analyze peak class hours."
+      ]
+    },
+    "turno": {
+      "meaning": "Represents study shifts (morning, afternoon, evening).",
+      "real_world_use": "Organizes schedules by time slots.",
+      "question_examples": [
+        "Which courses are taught in the evening?",
+        "How many students are in morning vs evening shifts?"
+      ],
+      "insight_examples": [
+        "Identify underutilized shifts.",
+        "Balance teacher loads across shifts."
+      ]
+    },
+    "periodo": {
+      "meaning": "Academic periods with start and end dates.",
+      "real_world_use": "Defines timeframes for semesters or terms.",
+      "question_examples": [
+        "When does the current academic period end?",
+        "Which courses belong to this period?"
+      ],
+      "insight_examples": [
+        "Track trends by academic year.",
+        "Align scheduling with administrative calendars."
+      ]
+    },
+    "grupo_sincro": {
+      "meaning": "Represents synchronized or dependent course groups.",
+      "real_world_use": "Links related courses together for scheduling or program requirements.",
+      "question_examples": [
+        "Which courses are synchronized?",
+        "What is the parent course for this group?"
+      ],
+      "insight_examples": [
+        "Ensures consistency across linked courses.",
+        "Detect dependency chains in course structures."
+      ]
+    },
+    "departamento": {
+      "meaning": "Administrative departments.",
+      "real_world_use": "Organizes provinces and districts.",
+      "question_examples": [
+        "Which provinces belong to Department X?",
+        "What is the name of Department Y?"
+      ],
+      "insight_examples": [
+        "Geo-level grouping of academic data.",
+        "Used for reporting by region."
+      ]
+    },
+    "provincia": {
+      "meaning": "Provinces within departments.",
+      "real_world_use": "Intermediate geo-division for districts.",
+      "question_examples": [
+        "Which districts belong to Province A?",
+        "Which department does Province B belong to?"
+      ],
+      "insight_examples": [
+        "Supports regional distribution analysis.",
+        "Maps academic operations geographically."
+      ]
+    },
+    "distrito": {
+      "meaning": "Districts within provinces.",
+      "real_world_use": "Lowest-level geo entity.",
+      "question_examples": [
+        "Which province does District Z belong to?",
+        "List all districts in Department X."
+      ],
+      "insight_examples": [
+        "Helps locate campuses by district.",
+        "Supports geo-based planning."
+      ]
+    },
+    "user": {
+      "meaning": "System users including authentication info and profile.",
+      "real_world_use": "Handles login and user identity.",
+      "question_examples": [
+        "Which users are active?",
+        "What is the email of User X?"
+      ],
+      "insight_examples": [
+        "Track system adoption.",
+        "Identify inactive accounts."
+      ]
+    },
+    "modulo": {
+      "meaning": "System modules for RBAC grouping.",
+      "real_world_use": "Defines feature categories for permissions.",
+      "question_examples": [
+        "Which items belong to Module A?",
+        "What is the purpose of Module X?"
+      ],
+      "insight_examples": [
+        "Supports feature-level access control.",
+        "Organizes system functionality."
+      ]
+    },
+    "item": {
+      "meaning": "System actions or features under modules.",
+      "real_world_use": "Atomic units of permissions.",
+      "question_examples": [
+        "Which module does Item Y belong to?",
+        "What actions are available in this module?"
+      ],
+      "insight_examples": [
+        "Supports detailed permission mapping.",
+        "Analyzes frequently used actions."
+      ]
+    },
+    "permission": {
+      "meaning": "Links users to items (RBAC permissions).",
+      "real_world_use": "Defines who can do what in the system.",
+      "question_examples": [
+        "Which permissions does User A have?",
+        "Which users can access Item B?"
+      ],
+      "insight_examples": [
+        "Audit access rights.",
+        "Detect over-privileged users."
+      ]
+    },
+    "log": {
+      "meaning": "Tracks user actions with before/after states.",
+      "real_world_use": "Provides an audit trail of system activity.",
+      "question_examples": [
+        "Which actions did User X perform yesterday?",
+        "What was changed in Entity Y?"
+      ],
+      "insight_examples": [
+        "Detect suspicious activity.",
+        "Trace errors or rollbacks."
+      ]
+    }
+  },
+  "global_insights": [
+    "Attendance (asistencia) vs schedules (horario) → identify lateness or absences.",
+    "Workload (carga_lectiva, docente, horario) → balance teacher assignments.",
+    "Academic hierarchy (curso → programa → facultad, turno, periodo) → analyze curricula.",
+    "Geo-structure (departamento → provincia → distrito) → map operations geographically.",
+    "System usage (usuario, modulo, item, permission, log) → monitor security and activity."
+  ]
+}
